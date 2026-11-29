@@ -425,7 +425,7 @@ You can verify the server and client mechanics end-to-end by running a local ser
 ### Automated Unit & Concurrency Tests
 To run the automated test suite covering protocol parsing, state transitions, and race-condition checks:
 ```bash
-go test -race tests/...
+go test -race ./tests/...
 ```
 
 ## Resources
